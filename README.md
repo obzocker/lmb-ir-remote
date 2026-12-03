@@ -8,10 +8,14 @@ Control all 18 buttons on the Light My Bricks 2.0 remote (LMB-RC) with device-pa
 
 ## Install
 
+<!-- ha-marketplace:exclude-start -->
 [![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=obzocker&repository=lmb-ir-remote&category=integration)
 
+To add this repository to the Marketplace, select the badge above, or go to **Settings > Marketplace > Add from link**, enter `https://github.com/obzocker/lmb-ir-remote` and select **Add**. Connect GitHub if prompted.
+<!-- ha-marketplace:exclude-end -->
+
 1. **Set up an infrared emitter.** Any emitter that Home Assistant lists as an infrared entity works. To build one, follow [Build an emitter with ESPHome](#build-an-emitter-with-esphome).
-2. **Install the integration.** Select the badge above, or in **Settings > Marketplace > Add from link**, enter `https://github.com/obzocker/lmb-ir-remote` and select **Add**. Connect GitHub if prompted. Open **Light My Bricks IR**, select **Install**, and follow the prompts. When setup asks for an emitter, select yours. If setup does not open, go to **Settings > Devices & services > Add integration** and search for **Light My Bricks IR**.
+2. **Install the integration.** In the Marketplace, open **Light My Bricks IR**, select **Install**, and follow the prompts. When setup asks for an emitter, select yours. If setup does not open, go to **Settings > Devices & services > Add integration** and search for **Light My Bricks IR**.
 
 To switch emitters, open the integration entry and choose **Reconfigure**. If you rename the emitter entity, select it again there to restore the remote and buttons.
 
