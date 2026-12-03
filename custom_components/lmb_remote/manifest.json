@@ -12,5 +12,5 @@
   "integration_type": "device",
   "iot_class": "assumed_state",
   "issue_tracker": "https://github.com/obzocker/lmb-ir-remote/issues",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
