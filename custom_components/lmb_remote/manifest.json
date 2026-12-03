@@ -1,0 +1,16 @@
+{
+  "domain": "lmb_remote",
+  "name": "Light My Bricks IR",
+  "categories": ["lighting"],
+  "codeowners": ["@obzocker"],
+  "config_flow": true,
+  "connectivity": ["infrared"],
+  "dependencies": [
+    "infrared"
+  ],
+  "documentation": "https://github.com/obzocker/lmb-ir-remote",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/obzocker/lmb-ir-remote/issues",
+  "version": "1.0.0"
+}

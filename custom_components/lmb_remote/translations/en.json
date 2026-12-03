@@ -1,0 +1,69 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select your infrared emitter",
+        "description": "Choose the emitter facing the Light My Bricks control board.",
+        "data": {
+          "emitter": "Infrared emitter"
+        }
+      },
+      "reconfigure": {
+        "title": "Change the infrared emitter",
+        "description": "Choose the emitter facing the Light My Bricks control board.",
+        "data": {
+          "emitter": "Infrared emitter"
+        }
+      }
+    },
+    "error": {
+      "invalid_emitter": "Select an available infrared emitter."
+    },
+    "abort": {
+      "already_configured": "This emitter already has a Light My Bricks remote.",
+      "no_emitters": "Add an infrared emitter to Home Assistant, then try again."
+    }
+  },
+  "entity": {
+    "button": {
+      "power_toggle": { "name": "Power toggle" },
+      "pause": { "name": "Pause" },
+      "volume_up": { "name": "Volume up" },
+      "volume_down": { "name": "Volume down" },
+      "cycle_up": { "name": "Cycle up" },
+      "cycle_down": { "name": "Cycle down" },
+      "brightness_up": { "name": "Brightness up" },
+      "brightness_down": { "name": "Brightness down" },
+      "effects_left": { "name": "Effects left" },
+      "effects_right": { "name": "Effects right" },
+      "red": { "name": "Red" },
+      "green": { "name": "Green" },
+      "blue": { "name": "Blue" },
+      "yellow": { "name": "Yellow" },
+      "orange": { "name": "Orange" },
+      "magenta": { "name": "Magenta" },
+      "warm_white": { "name": "Warm white" },
+      "cool_white": { "name": "Cool white" }
+    },
+    "select": {
+      "assumed_power": {
+        "name": "Assumed power",
+        "state": {
+          "on": "On",
+          "off": "Off"
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "unknown_command": {
+      "message": "Unknown LMB-RC command: {command}"
+    },
+    "hold_unsupported": {
+      "message": "LMB-RC supports individual presses. Use num_repeats for repeated presses."
+    },
+    "reloading": {
+      "message": "The remote is reloading, so the remaining presses were not sent."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "entity": {
+    "button": {
+      "power_toggle": { "default": "mdi:power" },
+      "pause": { "default": "mdi:pause" },
+      "volume_up": { "default": "mdi:volume-plus" },
+      "volume_down": { "default": "mdi:volume-minus" },
+      "cycle_up": { "default": "mdi:skip-next" },
+      "cycle_down": { "default": "mdi:skip-previous" },
+      "brightness_up": { "default": "mdi:brightness-7" },
+      "brightness_down": { "default": "mdi:brightness-5" },
+      "effects_left": { "default": "mdi:chevron-left" },
+      "effects_right": { "default": "mdi:chevron-right" },
+      "red": { "default": "mdi:alpha-r-circle" },
+      "green": { "default": "mdi:alpha-g-circle" },
+      "blue": { "default": "mdi:alpha-b-circle" },
+      "yellow": { "default": "mdi:alpha-y-circle" },
+      "orange": { "default": "mdi:alpha-o-circle" },
+      "magenta": { "default": "mdi:alpha-m-circle" },
+      "warm_white": { "default": "mdi:white-balance-incandescent" },
+      "cool_white": { "default": "mdi:white-balance-sunny" }
+    },
+    "select": {
+      "assumed_power": {
+        "default": "mdi:lightbulb-question",
+        "state": {
+          "on": "mdi:lightbulb-on",
+          "off": "mdi:lightbulb-off"
+        }
+      }
+    }
+  }
+}
