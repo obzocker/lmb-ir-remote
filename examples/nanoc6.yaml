@@ -30,7 +30,7 @@ captive_portal:
 
 remote_transmitter:
   id: lmb_tx
-  pin: GPIO2
+  pin: GPIO3
   carrier_duty_percent: 50%
   non_blocking: true
 

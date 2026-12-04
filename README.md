@@ -66,7 +66,7 @@ Use `power_toggle` for the physical lights. Other commands include `brightness_u
 
 ## Confirmed hardware
 
-Light My Bricks 2.0 Remote Control Pack (LMB-RC), M5Stack NanoC6 (ESP32-C6) with M5Stack Unit IR (U002) on the Grove port (GPIO2), and Home Assistant Core 2026.12.0. The [example configuration](examples/nanoc6.yaml) is written for this board and validated with ESPHome 2026.11.2.
+Light My Bricks 2.0 Remote Control Pack (LMB-RC), M5Stack NanoC6 (ESP32-C6) with M5Stack Unit IR (U002) on the Grove port (GPIO2), and Home Assistant Core 2026.12.0. The [example configuration](examples/nanoc6.yaml) is written for this board, uses its built-in IR LED (GPIO3) instead of the Unit IR, and is validated with ESPHome 2026.11.2.
 
 <details>
 <summary>Captured NEC codes and standalone ESPHome package</summary>
